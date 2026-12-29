@@ -1,0 +1,10 @@
+node_modules
+.nuxt
+.git
+.gitignore
+.data
+.cache
+dist
+*.log
+.env
+.DS_Store
