@@ -7,7 +7,7 @@ export interface ProjectCard {
 
 export const PROJECTS: ProjectCard[] = [
   { title: '用户中心', description: '管理你的糖果梦密钥', url: 'https://user.tgmeng.com', image: '/cards/license.webp' },
-  { title: '热榜', description: '全网热点实时追踪', url: 'https://tgmeng.com', image: '/cards/hot.webp' },
+  { title: '热榜', description: '全网热点实时追踪', url: 'https://x.tgmeng.com', image: '/cards/hot.webp' },
   { title: '开放平台', description: 'API 龙虾 爱马仕 搞起', url: 'https://open.tgmeng.com', image: '/cards/skill.webp' },
   { title: '状态监控', description: '热榜站可用性监控', url: 'https://status.tgmeng.com', image: '/cards/status.webp' },
   { title: '博客', description: '记录技术与生活', url: 'https://blog.tgmeng.com', image: '/cards/blog.webp' },

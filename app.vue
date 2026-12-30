@@ -138,7 +138,7 @@ onUnmounted(() => dispose())
         <img v-show="logoReady" ref="logo" :src="BRAND_LOGO_URLS.siteDark" width="54" height="54" alt="" @load="logoReady = true" />
       </span>糖果梦
     </a>
-    <a class="hot" href="https://tgmeng.com" target="_blank" rel="noopener">进入热榜</a>
+    <a class="hot" href="https://x.tgmeng.com" target="_blank" rel="noopener">进入热榜</a>
   </header>
   <main>
     <section id="home" ref="hero" aria-label="糖果梦，汇聚全网热点">
