@@ -12,7 +12,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'zh-CN' },
-      title: '糖果梦 TGMENG · 全网热点，汇聚于此',
+      title: '糖果梦',
       meta: [
         { name: 'description', content: '探索糖果梦的全网热榜、网址导航、在线工具、开放平台与技术博客。' },
         { name: 'theme-color', content: '#030304' },
