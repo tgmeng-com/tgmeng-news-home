@@ -149,7 +149,6 @@ onUnmounted(() => dispose())
     <section id="about" class="content" aria-label="糖果梦产品与服务">
       <nav class="projects">
         <a v-for="project in PROJECTS" :key="project.url" class="project" :href="project.url" target="_blank" rel="noopener noreferrer">
-          <img :src="project.image" alt="" loading="lazy" decoding="async" draggable="false" />
           <span class="project-body">
             <strong>{{ project.title }}</strong>
             <small>{{ project.description }}</small>
