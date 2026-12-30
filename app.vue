@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { BRAND_LOGO_URLS } from './utils/brandLogo'
 import { gravity } from './utils/gravity'
+import { PROJECTS } from './utils/projects'
 
 const hero = ref<HTMLElement>()
 const image = ref<HTMLImageElement>()
@@ -145,11 +146,16 @@ onUnmounted(() => dispose())
       <img ref="image" src="/singularity.webp" alt="" width="900" height="1560" fetchpriority="high" draggable="false" />
       <canvas ref="canvas" hidden aria-hidden="true" />
     </section>
-    <section id="about" class="content">
-      <h2>关于糖果梦</h2>
-      <div>
-        <p>世界每天都在更新。我们做热榜，想知道大家在关注什么；做导航和工具，想让每一次好奇，都能顺手试一试。</p>
-      </div>
+    <section id="about" class="content" aria-label="糖果梦产品与服务">
+      <nav class="projects">
+        <a v-for="project in PROJECTS" :key="project.url" class="project" :href="project.url" target="_blank" rel="noopener noreferrer">
+          <img :src="project.image" alt="" loading="lazy" decoding="async" draggable="false" />
+          <span class="project-body">
+            <strong>{{ project.title }}</strong>
+            <small>{{ project.description }}</small>
+          </span>
+        </a>
+      </nav>
     </section>
   </main>
 </template>
