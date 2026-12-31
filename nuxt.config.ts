@@ -6,8 +6,8 @@ export default defineNuxtConfig({
   ssr: true,
   routeRules: { '/': { prerender: true } },
   runtimeConfig: {
-    // 热榜后端内网地址，仅服务端使用；与热榜前端保持同一调用方式
-    newsApiBase: process.env.NUXT_NEWS_API_BASE || 'http://10.0.8.12:4700'
+    newsApiBase: process.env.NUXT_NEWS_API_BASE || 'https://api-open.tgmeng.com/v1',
+    openApiKey: process.env.NUXT_OPEN_API_KEY || 'tgm_internal_0w4IBdVbBb2o4owoBknnyOyOWMyK0fR4SWHmWxL1gf'
   },
   app: {
     head: {
